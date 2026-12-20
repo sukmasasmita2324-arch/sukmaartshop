@@ -2,7 +2,6 @@
 // Sukma Art Shop - Main Application Script
 // ============================================
 
-// Fallback data jika halaman dibuka langsung via file:// (tanpa HTTP server)
 const DEFAULT_DATA = {
     store: {
         name: 'Sukma Art Shop',
@@ -45,27 +44,27 @@ const DEFAULT_DATA = {
     },
     products: [
         // Kerajinan Rotan
-        { id: 1, name: 'Bathroom Laundry Basket', category: 'Kerajinan Rotan', price: 500000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/Bathroom Laundry Basket.jpg', desc: 'Keranjang laundry rotan alami anyaman tangan yang kokoh dan rapi dipadukan dengan tutup berpegangan. Cocok untuk pakaian kotor, handuk bersih, hingga selimut—pas banget untuk rumah, kos, maupun villa.' },
-        { id: 2, name: 'Round Rattan Crossbody Bag', category: 'Kerajinan Rotan', price: 450000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/f36b20b9c6bb0caa124c35f6ba87352f.jpg', desc: 'Tas rotan bulat dengan motif anyaman kerawang melingkar dan kancing pita rotan yang manis.' },
-        { id: 3, name: 'Round Rattan Bag – Classic Woven', category: 'Kerajinan Rotan', price: 350000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/tasrotan.jpg', desc: 'Tas rotan bulat beranyaman penuh yang rapat dan rapi dengan pengait kancing kulit cokelat. Desainnya simpel dan klasik.' },
-        { id: 4, name: 'Rattan Coaster', category: 'Kerajinan Rotan', price: 95000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/coastr.jpg', desc: 'Set tatakan gelas rotan anyaman tangan lengkap dengan wadah penyimpanan yang rapi. Tahan panas dan estetik untuk melindungi meja makan, kafe, maupun villa Anda.' },
-        { id: 5, name: 'Woven Lidded Basket', category: 'Kerajinan Rotan', price: 350000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/KENDI.jpg', desc: 'Wadah penyimpanan anyaman tangan bertutup dengan motif hitam putih yang modern dan estetik. Cocok untuk menyimpan perhiasan, aksesoris, atau pernak-pernik kecil agar meja tetap rapi.' },
-        { id: 6, name: 'Round Rattan Serving Tray Set', category: 'Kerajinan Rotan', price: 550000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/tray.jpg', desc: 'Set nampan rotan bulat anyaman tangan dengan pegangan samping yang kokoh. Praktis dan estetik untuk menyajikan makanan, minuman, atau dekorasi meja.' },
+        { id: 1, name: 'Bathroom Laundry Basket', category: 'Kerajinan Rotan', price: 500000, img: 'images/Bathroom Laundry Basket.jpg', desc: 'Keranjang laundry rotan alami anyaman tangan yang kokoh dan rapi dipadukan dengan tutup berpegangan. Cocok untuk pakaian kotor, handuk bersih, hingga selimut—pas banget untuk rumah, kos, maupun villa.' },
+        { id: 2, name: 'Round Rattan Crossbody Bag', category: 'Kerajinan Rotan', price: 450000, img: 'images/f36b20b9c6bb0caa124c35f6ba87352f.jpg', desc: 'Tas rotan bulat dengan motif anyaman kerawang melingkar dan kancing pita rotan yang manis.' },
+        { id: 3, name: 'Round Rattan Bag – Classic Woven', category: 'Kerajinan Rotan', price: 350000, img: 'images/tasrotan.jpg', desc: 'Tas rotan bulat beranyaman penuh yang rapat dan rapi dengan pengait kancing kulit cokelat. Desainnya simpel dan klasik.' },
+        { id: 4, name: 'Rattan Coaster', category: 'Kerajinan Rotan', price: 95000, img: 'images/coastr.jpg', desc: 'Set tatakan gelas rotan anyaman tangan lengkap dengan wadah penyimpanan yang rapi. Tahan panas dan estetik untuk melindungi meja makan, kafe, maupun villa Anda.' },
+        { id: 5, name: 'Woven Lidded Basket', category: 'Kerajinan Rotan', price: 350000, img: 'images/KENDI.jpg', desc: 'Wadah penyimpanan anyaman tangan bertutup dengan motif hitam putih yang modern dan estetik. Cocok untuk menyimpan perhiasan, aksesoris, atau pernak-pernik kecil agar meja tetap rapi.' },
+        { id: 6, name: 'Round Rattan Serving Tray Set', category: 'Kerajinan Rotan', price: 550000, img: 'images/tray.jpg', desc: 'Set nampan rotan bulat anyaman tangan dengan pegangan samping yang kokoh. Praktis dan estetik untuk menyajikan makanan, minuman, atau dekorasi meja.' },
 
         // Aluminium
-        { id: 7, name: 'Set Bokoran Aluminium Ukir Bali', category: 'Aluminium', price: 300000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/box.jpg', desc: 'Set bokoran aluminium bermotif ukir khas Bali, ringan, anti karat, dan elegan.' },
-        { id: 8, name: 'Classic Aluminum Ashtray', category: 'Aluminium', price: 150000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/asbak.jpg', desc: 'Asbak aluminium dengan tutup motif jaring timbul untuk meja teras atau ruang tamu.' },
-        { id: 9, name: 'Tissue Box', category: 'Aluminium', price: 300000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/tisau.jpg', desc: 'Kotak tisu warna perak dengan ukiran motif timbul dan kaki penyangga yang mewah. Cocok untuk mempercantik meja ruang tamu, meja makan, maupun villa.' },
-        { id: 10, name: 'Carved Aluminum Mirror', category: 'Aluminium', price: 400000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/cermin.jpg', desc: 'Cermin dinding dengan bingkai aluminium berukir motif klasik yang mewah dan elegan.' },
-        { id: 11, name: 'Silver Tin Scented Candle', category: 'Aluminium', price: 115000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/LILIN.jpg', desc: 'Lilin aromaterapi dalam wadah kotak logam berukir motif timbul warna perak yang elegan. Dilengkapi tutup sehingga praktis dibawa dan cocok dijadikan dekorasi maupun suvenir.' },
+        { id: 7, name: 'Set Bokoran Aluminium Ukir Bali', category: 'Aluminium', price: 300000, img: 'images/box.jpg', desc: 'Set bokoran aluminium bermotif ukir khas Bali, ringan, anti karat, dan elegan.' },
+        { id: 8, name: 'Classic Aluminum Ashtray', category: 'Aluminium', price: 150000, img: 'images/asbak.jpg', desc: 'Asbak aluminium dengan tutup motif jaring timbul untuk meja teras atau ruang tamu.' },
+        { id: 9, name: 'Tissue Box', category: 'Aluminium', price: 300000, img: 'images/tisau.jpg', desc: 'Kotak tisu warna perak dengan ukiran motif timbul dan kaki penyangga yang mewah. Cocok untuk mempercantik meja ruang tamu, meja makan, maupun villa.' },
+        { id: 10, name: 'Carved Aluminum Mirror', category: 'Aluminium', price: 400000, img: 'images/cermin.jpg', desc: 'Cermin dinding dengan bingkai aluminium berukir motif klasik yang mewah dan elegan.' },
+        { id: 11, name: 'Silver Tin Scented Candle', category: 'Aluminium', price: 115000, img: 'images/LILIN.jpg', desc: 'Lilin aromaterapi dalam wadah kotak logam berukir motif timbul warna perak yang elegan. Dilengkapi tutup sehingga praktis dibawa dan cocok dijadikan dekorasi maupun suvenir.' },
 
         // Kerajinan Kayu Jati
-        { id: 12, name: 'Wooden Tray Set', category: 'Kerajinan Kayu Jati', price: 400000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/traykayu.jpg', desc: 'Nampan saji kayu jati food-grade dengan serat alami yang eksotis.' },
-        { id: 13, name: 'Wood Spatula', category: 'Kerajinan Kayu Jati', price: 50000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/spatula.jpg', desc: 'Spatula kayu dengan serat yang cantik dan permukaan halus. Aman untuk wajan antilengket, tahan panas, dan bikin tampilan dapur jadi lebih estetik.' },
-        { id: 14, name: 'Round Wooden Plate', category: 'Kerajinan Kayu Jati', price: 140000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/piring.jpg', desc: 'Piring saji dari kayu jati tua pilihan, kuat dan tahan lama.' },
-        { id: 15, name: 'Wooden Spoon & Fork Set', category: 'Kerajinan Kayu Jati', price: 40000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/setsendok.jpg', desc: 'Set sendok dan garpu kayu alami dengan finishing cokelat tua yang halus dan estetik.' },
-        { id: 16, name: 'Wooden Coaster', category: 'Kerajinan Kayu Jati', price: 55000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/COASTERKAYU.jpg', desc: 'Tatakan gelas bulat kayu jati untuk melindungi permukaan meja dari panas dan noda, cocok untuk rumah, kafe, maupun villa.' },
-        { id: 17, name: 'Wooden Bowl', category: 'Kerajinan Kayu Jati', price: 150000, img: 'c:/Users/Hype AMD/Pictures/Saved Pictures/MANGKUK.jpg', desc: 'Mangkuk kayu jati serbaguna untuk salad, buah, maupun dekorasi meja makan.' }
+        { id: 12, name: 'Wooden Tray Set', category: 'Kerajinan Kayu Jati', price: 400000, img: 'images/traykayu.jpg', desc: 'Nampan saji kayu jati food-grade dengan serat alami yang eksotis.' },
+        { id: 13, name: 'Wood Spatula', category: 'Kerajinan Kayu Jati', price: 50000, img: 'images/spatula.jpg', desc: 'Spatula kayu dengan serat yang cantik dan permukaan halus. Aman untuk wajan antilengket, tahan panas, dan bikin tampilan dapur jadi lebih estetik.' },
+        { id: 14, name: 'Round Wooden Plate', category: 'Kerajinan Kayu Jati', price: 140000, img: 'images/piring.jpg', desc: 'Piring saji dari kayu jati tua pilihan, kuat dan tahan lama.' },
+        { id: 15, name: 'Wooden Spoon & Fork Set', category: 'Kerajinan Kayu Jati', price: 40000, img: 'images/setsendok.jpg', desc: 'Set sendok dan garpu kayu alami dengan finishing cokelat tua yang halus dan estetik.' },
+        { id: 16, name: 'Wooden Coaster', category: 'Kerajinan Kayu Jati', price: 55000, img: 'images/COASTERKAYU.jpg', desc: 'Tatakan gelas bulat kayu jati untuk melindungi permukaan meja dari panas dan noda, cocok untuk rumah, kafe, maupun villa.' },
+        { id: 17, name: 'Wooden Bowl', category: 'Kerajinan Kayu Jati', price: 150000, img: 'images/MANGKUK.jpg', desc: 'Mangkuk kayu jati serbaguna untuk salad, buah, maupun dekorasi meja makan.' }
     ],
     orders: [
         {
@@ -109,6 +108,18 @@ const refreshIcons = () => {
     }
 };
 
+// Normalisasi path gambar agar aman di GitHub Pages (menghapus path lokal Windows jika ada)
+function normalizeImgPath(img) {
+    if (!img) return '';
+    const trimmed = String(img).trim();
+    if (/^https?:\/\//i.test(trimmed)) return trimmed;
+    if (/^[a-zA-Z]:[\\/]/.test(trimmed) || trimmed.startsWith('file://')) {
+        const parts = trimmed.split(/[\\/]/);
+        return `images/${parts[parts.length - 1]}`;
+    }
+    return trimmed.replace(/^\.?\//, '');
+}
+
 // ===== DATA LOADER =====
 async function loadData() {
     if (!window.location.protocol.startsWith('http')) {
@@ -132,7 +143,7 @@ async function loadData() {
             infoModalsData = { ...infoModalsData, ...data.infoModals };
         }
         if (Array.isArray(data.products) && data.products.length > 0) {
-            products = data.products;
+            products = data.products.map(p => ({ ...p, img: normalizeImgPath(p.img) }));
         }
         if (Array.isArray(data.orders)) {
             orders = data.orders;
@@ -296,10 +307,12 @@ function renderProducts() {
     }
     empty.classList.add('hidden');
 
-    grid.innerHTML = filtered.map(p => `
+    grid.innerHTML = filtered.map(p => {
+        const imgSrc = normalizeImgPath(p.img);
+        return `
         <div class="bg-white rounded-3xl overflow-hidden border border-cream-200 shadow-sm hover:shadow-xl transition flex flex-col group">
             <button onclick="openProductModal(${p.id})" class="relative aspect-square overflow-hidden bg-cream-100 text-left">
-                <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                <img src="${imgSrc}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                     onerror="this.src='https://placehold.co/600x600/e5d5c0/4a3525?text=${encodeURIComponent(p.category)}'">
                 <span class="absolute top-3 left-3 bg-white/90 backdrop-blur px-2.5 py-1 rounded-full text-[10px] font-bold text-wood-800">${p.category}</span>
             </button>
@@ -313,7 +326,8 @@ function renderProducts() {
                 </div>
             </div>
         </div>
-    `).join('');
+    `;
+    }).join('');
     refreshIcons();
 }
 
@@ -323,7 +337,7 @@ function addToCart(id, silent = false) {
     if (!prod) return;
     const existing = cart.find(i => i.id === id);
     if (existing) existing.qty++;
-    else cart.push({ ...prod, qty: 1 });
+    else cart.push({ ...prod, img: normalizeImgPath(prod.img), qty: 1 });
     updateBadges();
     if (!silent) showToast(`"${prod.name}" ditambahkan ke keranjang.`);
 }
@@ -394,7 +408,7 @@ function renderCart() {
         <div class="lg:col-span-8 space-y-3">
             ${cart.map(i => `
                 <div class="bg-white rounded-2xl p-4 border border-cream-200 flex items-center gap-4">
-                    <img src="${i.img}" alt="${i.name}" class="w-20 h-20 rounded-xl object-cover shrink-0"
+                    <img src="${normalizeImgPath(i.img)}" alt="${i.name}" class="w-20 h-20 rounded-xl object-cover shrink-0"
                         onerror="this.src='https://placehold.co/200x200/e5d5c0/4a3525?text=${encodeURIComponent(i.category)}'">
                     <div class="flex-1 min-w-0">
                         <h4 class="font-serif font-bold text-sm sm:text-base text-wood-900 truncate">${i.name}</h4>
@@ -672,7 +686,6 @@ function renderOwnerDashboard() {
     if (elCatalogCount) elCatalogCount.textContent = `${products.length} Produk`;
     syncStoreStatusUI();
 
-    // Payment breakdown
     const breakdown = document.getElementById('owner-payment-breakdown');
     if (breakdown) {
         breakdown.innerHTML = paymentMethods.map(m => {
@@ -685,7 +698,6 @@ function renderOwnerDashboard() {
         }).join('');
     }
 
-    // Orders table
     const body = document.getElementById('owner-orders-body');
     if (body) {
         body.innerHTML = orders.map(o => `
@@ -718,7 +730,6 @@ function renderOwnerDashboard() {
         `).join('');
     }
 
-    // Catalog table
     const prodBody = document.getElementById('owner-products-body');
     if (prodBody) {
         prodBody.innerHTML = products.map(p => `
@@ -758,7 +769,7 @@ function saveOwnerProduct(e) {
             name,
             category,
             price,
-            img: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=600&q=80',
+            img: 'images/tray.jpg',
             desc: `Produk kerajinan ${category} pilihan Sukma Art Shop.`
         });
         showToast(`Produk "${name}" ditambahkan ke katalog.`);
@@ -817,7 +828,7 @@ function openProductModal(id) {
     if (!p) return;
     document.getElementById('product-modal-content').innerHTML = `
         <div class="grid sm:grid-cols-2">
-            <img src="${p.img}" alt="${p.name}" class="w-full h-64 sm:h-full object-cover"
+            <img src="${normalizeImgPath(p.img)}" alt="${p.name}" class="w-full h-64 sm:h-full object-cover"
                 onerror="this.src='https://placehold.co/600x600/e5d5c0/4a3525?text=${encodeURIComponent(p.category)}'">
             <div class="p-6 flex flex-col justify-between space-y-4">
                 <div class="space-y-2">
